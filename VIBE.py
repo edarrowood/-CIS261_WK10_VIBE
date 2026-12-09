@@ -1,6 +1,11 @@
 # Elizabeth Arrowood
 # CIS261
 # WK10 VIBE Coding
+# VIBE Usage:
+# Used GitHub Copilot to assist with developing the program.
+# Reviewed and tested the AI-generated code.
+# Tested grade calculations, student searches, class statistics,
+# file saving, file loading, and the ESC key exit feature.
 
 """Student Grade Calculator"""
 
